@@ -14,9 +14,11 @@ After approximately 90 hours of documented project work, Bubbles took third plac
 
 ## Pictures
 
-![Irl Photo](Renders/Bubbles_Day_1_Under_1MB.jpg)
-![Irl Fight Photo](Renders/Bubbles%20Image1.png)
-![Irl Fight Photo 2](Renders/Bubbles%20Image2.png)
+<p align="center">
+  <img src="./Renders/Bubbles_Day_1_Under_1MB.jpg" alt="Irl Photo" width="100%"/>
+  <img src="./Renders/Bubbles%20Image1.png" alt="Irl Fight Photo" width="100%"/>
+  <img src="./Renders/fight3.gif" alt="Irl Fight gif 3" width="100%"/>
+</p>
 
 ## Competition History
 
@@ -42,7 +44,7 @@ The [engineering journal](JOURNAL.md) documents approximately 90 hours of projec
 
 It covers the initial design, manufacturing, electronics assembly, testing, troubleshooting, and post-competition inspection of Bubbles Mk. I.
 
-There are plenty of pictures, questionable decisions, and lessons learned along the way.
+There are plenty of questionable decisions and lessons learned along the way.
 
 ## Contributing
 
