@@ -50,7 +50,7 @@ Vortex 80A ESC (Spinner 80A),1,35.00,https://repeat-robotics.com/collections/ele
 2836 Brushless Motor,1,20.00,https://repeat-robotics.com/collections/beetleweight/products/repeat-2836-brushless-motor
 AM32 Dual Brushless Drive ESC,1,45.00,https://repeat-robotics.com/products/repeat-am32-dual-brushless-drive-esc
 Max Brushless 2006 Mk2 Beetleweight Planetary Gearmotor,2,50.00,https://repeat-robotics.com/products/repeat-drive-max-v2
-Repeat Robotics Order 1 Subtotal,,352.50,
+Repeat Robotics Order 1 Subtotal,,397.50,
 Repeat Robotics Order 1 Shipping,,8.52,
 Repeat Robotics Order 1 Taxes (included),,0.00,
 Repeat Robotics Order 1 Total,,406.02,
@@ -60,15 +60,15 @@ Repeat Robotics Order 2 Subtotal,,45.00,
 Repeat Robotics Order 2 Shipping,1,6.99,
 Repeat Robotics Order 2 Taxes (included),,0.00,
 Repeat Robotics Order 2 Total,,51.99,
-Repeat Robotics Combined Total,,413.01,
+Repeat Robotics Combined Total,,458.01,
 ,,,
 SendCutSend Order S442V763,,,
 Bubbles V1 Short Fork V2 - AR500 Steel 0.250 in,6,3.27,https://sendcutsend.com/
 Bubbles V1 Long Fork V2 - AR500 Steel 0.250 in,3,5.34,https://sendcutsend.com/
 SendCutSend Line Item Subtotal,,35.64,
-SendCutSend Discount (TOMSCSTOM15),0,-5.35,
-SendCutSend Shipping,0,0.00,
+SendCutSend Discount (TOMSCSTOM15),,-5.35,
+SendCutSend Shipping,,0.00,
 SendCutSend Taxes,,2.42,
 SendCutSend Total,,32.71,
 ,,,
-Grand Total,,831.13,
+Grand Total,,876.13,
